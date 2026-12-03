@@ -93,3 +93,4 @@
 | [93](spec/aep-93) | Console: Async Actions & Notification Center | Final | Standard/Interface | 2026-09-04 | 2026-10-28 |  |
 | [94](spec/aep-94) | Console: Organizations and Projects | Final | Standard/Interface | 2026-09-04 | 2026-10-27 |  |
 | [95](spec/aep-95) | One-Way AKT Sink to Solana | Draft | Standard/Core | 2026-10-27 |  |  |
+| [97](spec/aep-97) | Quantum Proofing Akash | Draft | Standard/Core | 2026-12-03 |  | 2027-03-31 |

@@ -1197,5 +1197,27 @@
     "discussions-to": "https://github.com/orgs/akash-network/discussions",
     "roadmap": "major",
     "requires": 79
+  },
+  {
+    "aep": 97,
+    "title": "Quantum Proofing Akash",
+    "description": [
+      "Hybrid ML-KEM key exchange on every channel that carries tenant secrets",
+      "then ML-DSA signatures for accounts and validators on akashnet-2",
+      "with Solana following when it can verify them"
+    ],
+    "author": "Greg Osuri (@gosuri)",
+    "status": "Draft",
+    "type": "Standard",
+    "category": "Core",
+    "created": "2026-12-03T00:00:00.000Z",
+    "estimated-completion": "2027-03-31T00:00:00.000Z",
+    "discussions-to": "https://github.com/orgs/akash-network/discussions",
+    "roadmap": "major",
+    "requires": [
+      "64",
+      "79",
+      "95"
+    ]
   }
 ]
