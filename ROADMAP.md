@@ -79,3 +79,4 @@
 | [53](spec/aep-53) | Onchain Provider Incentives | 2026-12-31 | Major |
 | [79](spec/aep-79) | Akash on Shared Security | 2026-12-31 | Major |
 | [92](spec/aep-92) | Console: Data Persistence and Secrets | 2026-12-31 | Major |
+| [97](spec/aep-97) | Quantum Proofing Akash | 2027-03-31 | Major |
