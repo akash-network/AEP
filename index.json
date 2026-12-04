@@ -34,14 +34,16 @@
     "title": "Trusted Execution Environment (TEE)",
     "author": "Adam Bozanich (@boz) Greg Osuri (@gosuri)",
     "discussions-to": "https://github.com/orgs/akash-network/discussions/614",
-    "status": "Draft",
+    "status": "Abandoned",
     "type": "Standard",
     "category": "Core",
     "created": "2020-03-17T00:00:00.000Z",
     "updated": "2025-07-30T00:00:00.000Z",
-    "estimated-completion": "2025-09-30T00:00:00.000Z",
-    "superseded-by": 29,
-    "roadmap": "major"
+    "superseded-by": [
+      "29",
+      "65",
+      "83"
+    ]
   },
   {
     "aep": 13,
@@ -338,24 +340,24 @@
     "aep": 34,
     "title": "Workload Log Forwarding via Akash Console",
     "author": "Anil Murty (@anilmurty)",
-    "status": "Draft",
+    "status": "Final",
     "type": "Standard",
     "category": "Interface",
     "created": "2024-12-01T00:00:00.000Z",
     "updated": "2025-01-10T00:00:00.000Z",
-    "estimated-completion": "2026-02-28T00:00:00.000Z",
+    "completed": "2026-04-07T00:00:00.000Z",
     "roadmap": "minor"
   },
   {
     "aep": 35,
     "title": "Realtime Pricing In Akash Console",
     "author": "Anil Murty (@anilmurty)",
-    "status": "Draft",
+    "status": "Final",
     "type": "Standard",
     "category": "Interface",
     "created": "2024-12-01T00:00:00.000Z",
     "updated": "2024-03-19T00:00:00.000Z",
-    "estimated-completion": "2026-05-15T00:00:00.000Z",
+    "completed": "2026-06-30T00:00:00.000Z",
     "roadmap": "minor"
   },
   {
@@ -367,19 +369,19 @@
     "category": "Interface",
     "created": "2024-12-01T00:00:00.000Z",
     "updated": "2025-07-07T00:00:00.000Z",
-    "estimated-completion": "2026-11-15T00:00:00.000Z",
+    "estimated-completion": "2027-06-30T00:00:00.000Z",
     "roadmap": "minor"
   },
   {
     "aep": 37,
     "title": "Lease control API via GRPC",
     "author": "Artur Troian (@troian)",
-    "status": "Draft",
+    "status": "Final",
     "type": "Standard",
     "category": "Core",
     "created": "2024-12-01T00:00:00.000Z",
     "updated": "2025-07-07T00:00:00.000Z",
-    "estimated-completion": "2026-02-28T00:00:00.000Z",
+    "completed": "2026-02-28T00:00:00.000Z",
     "roadmap": "minor"
   },
   {
@@ -424,25 +426,23 @@
     "aep": 40,
     "title": "Continuous Provider Audits",
     "author": "Anil Murty (@anilmurty)",
-    "status": "Draft",
+    "status": "Abandoned",
     "type": "Standard",
     "category": "Interface",
     "created": "2024-12-01T00:00:00.000Z",
     "updated": "2025-01-10T00:00:00.000Z",
-    "estimated-completion": "2026-06-15T00:00:00.000Z",
-    "roadmap": "minor"
+    "superseded-by": 86
   },
   {
     "aep": 41,
     "title": "Standard Provider Attributes",
     "author": "Anil Murty (@anilmurty)",
-    "status": "Draft",
+    "status": "Abandoned",
     "type": "Standard",
     "category": "Interface",
     "created": "2024-12-01T00:00:00.000Z",
     "updated": "2024-07-30T00:00:00.000Z",
-    "estimated-completion": "2026-07-31T00:00:00.000Z",
-    "roadmap": "minor"
+    "superseded-by": 86
   },
   {
     "aep": 42,
@@ -465,44 +465,38 @@
     "category": "Interface",
     "created": "2024-12-01T00:00:00.000Z",
     "updated": "2025-07-30T00:00:00.000Z",
-    "estimated-completion": "2026-07-15T00:00:00.000Z",
+    "estimated-completion": "2027-06-30T00:00:00.000Z",
     "roadmap": "minor"
   },
   {
     "aep": 44,
     "title": "Reserved Instances",
     "author": "Anil Murty (@anilmurty) Artur Troian (@troian)",
-    "status": "Draft",
+    "status": "Abandoned",
     "type": "Standard",
     "category": "Core",
     "created": "2024-12-01T00:00:00.000Z",
-    "updated": "2025-01-11T00:00:00.000Z",
-    "estimated-completion": "2026-10-31T00:00:00.000Z",
-    "roadmap": "minor"
+    "updated": "2025-01-11T00:00:00.000Z"
   },
   {
     "aep": 45,
     "title": "Offchain Compute Inventory",
     "author": "Anil Murty (@anilmurty)",
-    "status": "Draft",
+    "status": "Abandoned",
     "type": "Standard",
     "category": "Interface",
     "created": "2024-12-01T00:00:00.000Z",
-    "updated": "2024-12-01T00:00:00.000Z",
-    "estimated-completion": "2026-08-31T00:00:00.000Z",
-    "roadmap": "minor"
+    "updated": "2024-12-01T00:00:00.000Z"
   },
   {
     "aep": 46,
     "title": "Spot Instances",
     "author": "Anil Murty (@anilmurty) Artur Troian (@troian)",
-    "status": "Draft",
+    "status": "Abandoned",
     "type": "Standard",
     "category": "Interface",
     "created": "2024-12-01T00:00:00.000Z",
-    "updated": "2025-01-11T00:00:00.000Z",
-    "estimated-completion": "2026-08-30T00:00:00.000Z",
-    "roadmap": "minor"
+    "updated": "2025-01-11T00:00:00.000Z"
   },
   {
     "aep": 47,
@@ -555,37 +549,32 @@
     "aep": 50,
     "title": "Secrets Management",
     "author": "Artur Troian (@troian) Adam Bozanich (@boz)",
-    "status": "Draft",
+    "status": "Abandoned",
     "type": "Standard",
     "category": "Core",
     "created": "2024-12-01T00:00:00.000Z",
     "updated": "2025-01-10T00:00:00.000Z",
-    "estimated-completion": "2026-06-30T00:00:00.000Z",
-    "roadmap": "minor"
+    "superseded-by": 92
   },
   {
     "aep": 51,
     "title": "Lease Change Request",
     "author": "Anil Murty (@anilmurty)",
-    "status": "Draft",
+    "status": "Abandoned",
     "type": "Standard",
     "category": "Core",
     "created": "2024-12-01T00:00:00.000Z",
-    "updated": "2025-01-10T00:00:00.000Z",
-    "estimated-completion": "2026-07-31T00:00:00.000Z",
-    "roadmap": "minor"
+    "updated": "2025-01-10T00:00:00.000Z"
   },
   {
     "aep": 52,
     "title": "Rollover Provider",
     "author": "Anil Murty (@anilmurty)",
-    "status": "Draft",
+    "status": "Abandoned",
     "type": "Core",
     "category": "Interface",
     "created": "2024-12-01T00:00:00.000Z",
-    "updated": "2024-12-01T00:00:00.000Z",
-    "estimated-completion": "2026-08-30T00:00:00.000Z",
-    "roadmap": "minor"
+    "updated": "2024-12-01T00:00:00.000Z"
   },
   {
     "aep": 53,
@@ -650,25 +639,24 @@
     "aep": 58,
     "title": "Per Node Resources in Console",
     "author": "Anil Murty (@anilmurty)",
-    "status": "Draft",
+    "status": "Final",
     "type": "Standard",
     "category": "Interface",
     "created": "2024-01-05T00:00:00.000Z",
     "updated": "2025-07-07T00:00:00.000Z",
-    "estimated-completion": "2026-07-31T00:00:00.000Z",
+    "completed": "2026-09-30T00:00:00.000Z",
     "roadmap": "minor"
   },
   {
     "aep": 59,
     "title": "Provider Notifications",
     "author": "Anil Murty (@anilmurty)",
-    "status": "Draft",
+    "status": "Abandoned",
     "type": "Standard",
     "category": "Interface",
     "created": "2024-01-05T00:00:00.000Z",
     "updated": "2025-07-30T00:00:00.000Z",
-    "estimated-completion": "2026-05-31T00:00:00.000Z",
-    "roadmap": "major"
+    "superseded-by": 86
   },
   {
     "aep": 6,
@@ -862,12 +850,12 @@
     "title": "Console - New Product Announcement feature",
     "description": "A way to inform customers and users about what's new in Akash",
     "author": "Anil Murty (@anilmurty)",
-    "status": "Draft",
+    "status": "Final",
     "type": "Standard",
     "category": "Interface",
     "created": "2025-07-31T00:00:00.000Z",
     "updated": "2025-07-31T00:00:00.000Z",
-    "estimated-completion": "2026-05-31T00:00:00.000Z",
+    "completed": "2026-10-27T00:00:00.000Z",
     "roadmap": "minor"
   },
   {
@@ -1022,7 +1010,7 @@
     "type": "Standard",
     "category": "Interface",
     "created": "2026-04-24T00:00:00.000Z",
-    "estimated-completion": "2026-09-30T00:00:00.000Z",
+    "estimated-completion": "2027-06-30T00:00:00.000Z",
     "discussions-to": "https://github.com/orgs/akash-network/discussions",
     "roadmap": "major",
     "replaces": 28
