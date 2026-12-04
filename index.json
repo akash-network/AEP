@@ -525,7 +525,7 @@
     "category": "Core",
     "created": "2024-12-01T00:00:00.000Z",
     "updated": "2025-01-11T00:00:00.000Z",
-    "estimated-completion": "2026-07-30T00:00:00.000Z",
+    "estimated-completion": "2027-06-30T00:00:00.000Z",
     "roadmap": "major"
   },
   {
@@ -537,7 +537,7 @@
     "category": "Core",
     "created": "2024-12-01T00:00:00.000Z",
     "updated": "2026-05-01T00:00:00.000Z",
-    "estimated-completion": "2026-08-30T00:00:00.000Z",
+    "estimated-completion": "2027-03-31T00:00:00.000Z",
     "roadmap": "major"
   },
   {
@@ -746,12 +746,12 @@
     "aep": 65,
     "title": "Confidential Computing",
     "author": "Anil Murty (@anilmurty)",
-    "status": "Draft",
+    "status": "Final",
     "type": "Standard",
     "category": "Core",
     "created": "2025-05-14T00:00:00.000Z",
     "updated": "2025-05-14T00:00:00.000Z",
-    "estimated-completion": "2026-7-31",
+    "completed": "2026-10-31T00:00:00.000Z",
     "roadmap": "major"
   },
   {
@@ -763,7 +763,7 @@
     "category": "Core",
     "created": "2025-05-13T00:00:00.000Z",
     "updated": "2025-07-07T00:00:00.000Z",
-    "estimated-completion": "2026-06-30T00:00:00.000Z",
+    "estimated-completion": "2027-03-31T00:00:00.000Z",
     "roadmap": "major"
   },
   {
@@ -1095,6 +1095,7 @@
     "type": "Standard",
     "category": "Core",
     "created": "2026-08-24T00:00:00.000Z",
+    "estimated-completion": "2027-03-31T00:00:00.000Z",
     "discussions-to": "https://github.com/orgs/akash-network/discussions",
     "roadmap": "major"
   },
@@ -1128,11 +1129,11 @@
     "title": "Console: Data Persistence and Secrets",
     "description": "Move per-user data from browser storage into the Console database and store deployment secrets sealed under a KMS-backed key hierarchy",
     "author": "Maxime Beauchamp (@baktun14) Serhii Stotskyi (@stalniy)",
-    "status": "Draft",
+    "status": "Final",
     "type": "Standard",
     "category": "Interface",
     "created": "2026-09-04T00:00:00.000Z",
-    "estimated-completion": "2026-12-31T00:00:00.000Z",
+    "completed": "2026-11-15T00:00:00.000Z",
     "discussions-to": "https://github.com/orgs/akash-network/discussions",
     "roadmap": "major",
     "requires": [
@@ -1189,11 +1190,12 @@
       "Artur Troian (@troian)",
       "Joseph Chalabi (@chalabi2)"
     ],
-    "status": "Draft",
+    "status": "Final",
     "type": "Standard",
     "category": "Core",
     "created": "2026-10-27T00:00:00.000Z",
     "updated": "2026-11-04T00:00:00.000Z",
+    "completed": "2026-11-02T00:00:00.000Z",
     "discussions-to": "https://github.com/orgs/akash-network/discussions",
     "roadmap": "major",
     "requires": 79
