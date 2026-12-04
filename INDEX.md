@@ -47,8 +47,8 @@
 | [45](spec/aep-45) | Offchain Compute Inventory | Draft | Standard/Interface | 2024-12-01 |  | 2026-08-31 |
 | [46](spec/aep-46) | Spot Instances | Draft | Standard/Interface | 2024-12-01 |  | 2026-08-30 |
 | [47](spec/aep-47) | Long Standing Orders | Draft | Standard/Core | 2024-12-01 |  | 2026-12-31 |
-| [48](spec/aep-48) | Private Overlay Networking | Draft | Standard/Core | 2024-12-01 |  | 2026-07-30 |
-| [49](spec/aep-49) | Virtual Machines | Draft | Standard/Core | 2024-12-01 |  | 2026-08-30 |
+| [48](spec/aep-48) | Private Overlay Networking | Draft | Standard/Core | 2024-12-01 |  | 2027-06-30 |
+| [49](spec/aep-49) | Virtual Machines | Draft | Standard/Core | 2024-12-01 |  | 2027-03-31 |
 | [50](spec/aep-50) | Secrets Management | Draft | Standard/Core | 2024-12-01 |  | 2026-06-30 |
 | [51](spec/aep-51) | Lease Change Request | Draft | Standard/Core | 2024-12-01 |  | 2026-07-31 |
 | [52](spec/aep-52) | Rollover Provider | Draft | Core/Interface | 2024-12-01 |  | 2026-08-30 |
@@ -64,8 +64,8 @@
 | [62](spec/aep-62) | Provider Console - Node Manager | Final | Standard/Interface | 2024-03-15 | 2025-04-17 |  |
 | [63](spec/aep-63) | Console API for Managed Wallet Users - v1 | Final | Standard/Interface | 2024-03-14 | 2025-05-28 |  |
 | [64](spec/aep-64) | JWT Authentication for Provider API | Final | Standard/Core | 2025-04-03 | 2025-10-28 |  |
-| [65](spec/aep-65) | Confidential Computing | Draft | Standard/Core | 2025-05-14 |  | 2026-07-31 |
-| [66](spec/aep-66) | Custom Domain Certificates | Draft | Standard/Core | 2025-05-13 |  | 2026-06-30 |
+| [65](spec/aep-65) | Confidential Computing | Final | Standard/Core | 2025-05-14 | 2026-10-31 |  |
+| [66](spec/aep-66) | Custom Domain Certificates | Draft | Standard/Core | 2025-05-13 |  | 2027-03-31 |
 | [67](spec/aep-67) | Console Bid Screening | Final | Standard/Core | 2025-05-16 | 2026-07-17 |  |
 | [68](spec/aep-68) | Console - Billing & Usage | Final | Standard/Interface | 2025-05-20 | 2025-07-31 |  |
 | [69](spec/aep-69) | Provider Console API - v1 | Final | Standard/Interface | 2025-05-22 | 2025-07-25 |  |
@@ -87,10 +87,10 @@
 | [86](spec/aep-86) | Provider Verifications | Draft | Standard/Core | 2026-04-04 |  |  |
 | [88](spec/aep-88) | Pyth Router-Based Price Feed Contracts | Draft | Standard/Core | 2026-08-17 |  |  |
 | [89](spec/aep-89) | Unified Akash Command-Line Interface | Final (Core) | Standard/Interface | 2026-08-14 | 2026-10-08 |  |
-| [90](spec/aep-90) | Compute Offers | Draft | Standard/Core | 2026-08-24 |  |  |
+| [90](spec/aep-90) | Compute Offers | Draft | Standard/Core | 2026-08-24 |  | 2027-03-31 |
 | [91](spec/aep-91) | Console: Escrow Abstraction and Auto-Funding | Final | Standard/Interface | 2026-09-04 | 2026-09-09 |  |
-| [92](spec/aep-92) | Console: Data Persistence and Secrets | Draft | Standard/Interface | 2026-09-04 |  | 2026-12-31 |
+| [92](spec/aep-92) | Console: Data Persistence and Secrets | Final | Standard/Interface | 2026-09-04 | 2026-11-15 |  |
 | [93](spec/aep-93) | Console: Async Actions & Notification Center | Final | Standard/Interface | 2026-09-04 | 2026-10-28 |  |
 | [94](spec/aep-94) | Console: Organizations and Projects | Final | Standard/Interface | 2026-09-04 | 2026-10-27 |  |
-| [95](spec/aep-95) | One-Way AKT Sink to Solana | Draft | Standard/Core | 2026-10-27 |  |  |
+| [95](spec/aep-95) | One-Way AKT Sink to Solana | Final | Standard/Core | 2026-10-27 | 2026-11-02 |  |
 | [97](spec/aep-97) | Quantum Proofing Akash | Draft | Standard/Core | 2026-12-03 |  | 2027-03-31 |
