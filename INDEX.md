@@ -11,7 +11,7 @@
 | [9](spec/aep-9) | Trusted Providers | Final | Standard/Core | 2020-03-09 | 2021-02-17 |  |
 | [10](spec/aep-10) | Subsidized Computing Incentive | Draft | Standard/Economics | 2020-04-01 |  |  |
 | [11](spec/aep-11) | Managed Services Market | Draft | Standard/Core | 2020-03-09 |  | 2026-12-15 |
-| [12](spec/aep-12) | Trusted Execution Environment (TEE) | Draft | Standard/Core | 2020-03-17 |  | 2025-09-30 |
+| [12](spec/aep-12) | Trusted Execution Environment (TEE) | Abandoned | Standard/Core | 2020-03-17 |  |  |
 | [13](spec/aep-13) | Mainnet 2: DCX Platform | Final | Standard/Core | 2021-02-03 | 2021-02-17 |  |
 | [14](spec/aep-14) | IBC Interoperability | Final | Standard/Core | 2021-04-10 | 2021-04-24 |  |
 | [15](spec/aep-15) | Persistent Storage | Final | Standard/Core | 2021-04-16 | 2021-04-23 |  |
@@ -33,32 +33,32 @@
 | [31](spec/aep-31) | Credit Card Payments In Console | Final | Standard/Interface | 2024-08-29 | 2024-11-04 |  |
 | [32](spec/aep-32) | Akash Provider Console 1.0 | Final | Standard/Interface | 2024-12-01 | 2025-02-18 |  |
 | [33](spec/aep-33) | Escrow Balance Alerts in Akash Console | Final | Standard/Interface | 2024-12-01 | 2025-06-30 |  |
-| [34](spec/aep-34) | Workload Log Forwarding via Akash Console | Draft | Standard/Interface | 2024-12-01 |  | 2026-02-28 |
-| [35](spec/aep-35) | Realtime Pricing In Akash Console | Draft | Standard/Interface | 2024-12-01 |  | 2026-05-15 |
-| [36](spec/aep-36) | Custom Domain Configuration via Akash Console | Draft | Standard/Interface | 2024-12-01 |  | 2026-11-15 |
-| [37](spec/aep-37) | Lease control API via GRPC | Draft | Standard/Core | 2024-12-01 |  | 2026-02-28 |
+| [34](spec/aep-34) | Workload Log Forwarding via Akash Console | Final | Standard/Interface | 2024-12-01 | 2026-04-07 |  |
+| [35](spec/aep-35) | Realtime Pricing In Akash Console | Final | Standard/Interface | 2024-12-01 | 2026-06-30 |  |
+| [36](spec/aep-36) | Custom Domain Configuration via Akash Console | Draft | Standard/Interface | 2024-12-01 |  | 2027-06-30 |
+| [37](spec/aep-37) | Lease control API via GRPC | Final | Standard/Core | 2024-12-01 | 2026-02-28 |  |
 | [38](spec/aep-38) | Provider Content Moderation | Draft | Standard/Interface | 2024-12-01 |  | 2026-12-31 |
 | [39](spec/aep-39) | Lease Termination Reasons | Final | Standard/Interface | 2024-12-01 | 2026-06-10 |  |
-| [40](spec/aep-40) | Continuous Provider Audits | Draft | Standard/Interface | 2024-12-01 |  | 2026-06-15 |
-| [41](spec/aep-41) | Standard Provider Attributes | Draft | Standard/Interface | 2024-12-01 |  | 2026-07-31 |
+| [40](spec/aep-40) | Continuous Provider Audits | Abandoned | Standard/Interface | 2024-12-01 |  |  |
+| [41](spec/aep-41) | Standard Provider Attributes | Abandoned | Standard/Interface | 2024-12-01 |  |  |
 | [42](spec/aep-42) | Workload Logs on Decentralized Storage | Draft | Standard/Interface | 2024-12-01 |  | 2026-12-31 |
-| [43](spec/aep-43) | Workload Utilization Metrics | Draft | Standard/Interface | 2024-12-01 |  | 2026-07-15 |
-| [44](spec/aep-44) | Reserved Instances | Draft | Standard/Core | 2024-12-01 |  | 2026-10-31 |
-| [45](spec/aep-45) | Offchain Compute Inventory | Draft | Standard/Interface | 2024-12-01 |  | 2026-08-31 |
-| [46](spec/aep-46) | Spot Instances | Draft | Standard/Interface | 2024-12-01 |  | 2026-08-30 |
+| [43](spec/aep-43) | Workload Utilization Metrics | Draft | Standard/Interface | 2024-12-01 |  | 2027-06-30 |
+| [44](spec/aep-44) | Reserved Instances | Abandoned | Standard/Core | 2024-12-01 |  |  |
+| [45](spec/aep-45) | Offchain Compute Inventory | Abandoned | Standard/Interface | 2024-12-01 |  |  |
+| [46](spec/aep-46) | Spot Instances | Abandoned | Standard/Interface | 2024-12-01 |  |  |
 | [47](spec/aep-47) | Long Standing Orders | Draft | Standard/Core | 2024-12-01 |  | 2026-12-31 |
 | [48](spec/aep-48) | Private Overlay Networking | Draft | Standard/Core | 2024-12-01 |  | 2027-06-30 |
 | [49](spec/aep-49) | Virtual Machines | Draft | Standard/Core | 2024-12-01 |  | 2027-03-31 |
-| [50](spec/aep-50) | Secrets Management | Draft | Standard/Core | 2024-12-01 |  | 2026-06-30 |
-| [51](spec/aep-51) | Lease Change Request | Draft | Standard/Core | 2024-12-01 |  | 2026-07-31 |
-| [52](spec/aep-52) | Rollover Provider | Draft | Core/Interface | 2024-12-01 |  | 2026-08-30 |
+| [50](spec/aep-50) | Secrets Management | Abandoned | Standard/Core | 2024-12-01 |  |  |
+| [51](spec/aep-51) | Lease Change Request | Abandoned | Standard/Core | 2024-12-01 |  |  |
+| [52](spec/aep-52) | Rollover Provider | Abandoned | Core/Interface | 2024-12-01 |  |  |
 | [53](spec/aep-53) | Onchain Provider Incentives | Draft | Standard/Interface | 2024-12-01 |  | 2026-12-31 |
 | [54](spec/aep-54) | NextGen AMD GPU support | Draft | Standard/Core | 2024-01-05 |  | 2026-12-15 |
 | [55](spec/aep-55) | Buy Back and Burn AKT | Draft | Standard/Economics | 2024-12-07 |  |  |
 | [56](spec/aep-56) | Chain SDK | Final | Standard/Interface | 2025-01-10 | 2025-10-30 |  |
 | [57](spec/aep-57) | Automatic Escrow Top Up | Final | Standard/Interface | 2024-01-05 | 2025-01-30 |  |
-| [58](spec/aep-58) | Per Node Resources in Console | Draft | Standard/Interface | 2024-01-05 |  | 2026-07-31 |
-| [59](spec/aep-59) | Provider Notifications | Draft | Standard/Interface | 2024-01-05 |  | 2026-05-31 |
+| [58](spec/aep-58) | Per Node Resources in Console | Final | Standard/Interface | 2024-01-05 | 2026-09-30 |  |
+| [59](spec/aep-59) | Provider Notifications | Abandoned | Standard/Interface | 2024-01-05 |  |  |
 | [60](spec/aep-60) | Akash HomeNode - MVP | Final | Meta | 2024-12-01 | 2026-04-30 |  |
 | [61](spec/aep-61) | Enhanced Read Performance Onchain Queries | Final | Standard/Core | 2025-01-30 | 2025-03-12 |  |
 | [62](spec/aep-62) | Provider Console - Node Manager | Final | Standard/Interface | 2024-03-15 | 2025-04-17 |  |
@@ -72,7 +72,7 @@
 | [70](spec/aep-70) | Console API using JWT | Final | Standard/Interface | 2025-05-28 | 2025-08-30 |  |
 | [71](spec/aep-71) | Deployment Closure Alert in Console | Final | Standard/Interface | 2025-07-30 | 2025-07-17 |  |
 | [72](spec/aep-72) | Console - Improved User Onboarding | Final | Standard/Interface | 2025-07-31 | 2025-11-07 |  |
-| [73](spec/aep-73) | Console - New Product Announcement feature | Draft | Standard/Interface | 2025-07-31 |  | 2026-05-31 |
+| [73](spec/aep-73) | Console - New Product Announcement feature | Final | Standard/Interface | 2025-07-31 | 2026-10-27 |  |
 | [74](spec/aep-74) | Console - Auto Credit Reload | Final | Standard/Interface | 2025-07-31 | 2025-12-31 |  |
 | [75](spec/aep-75) | Multi-depositor escrow account | Final | Standard/Core | 2025-08-18 | 2025-08-30 |  |
 | [76](spec/aep-76) | Burn Mint Equilibrium On Akash | Final | Standard/Economics | 2025-09-21 | 2026-03-23 |  |
@@ -83,7 +83,7 @@
 | [82](spec/aep-82) | Resource Reclamation | Final (core) | Standard/Core | 2026-04-22 | 2026-06-11 |  |
 | [83](spec/aep-83) | Confidential Compute via Kata Containers | Final | Standard/Core | 2026-04-14 | 2026-07-17 |  |
 | [84](spec/aep-84) | Console Split: Managed Platform and Self-Custodial Air | Final | Standard/Interface | 2026-04-24 | 2026-07-21 |  |
-| [85](spec/aep-85) | Console: Buildpacks-Powered Deployments | Draft | Standard/Interface | 2026-04-24 |  | 2026-09-30 |
+| [85](spec/aep-85) | Console: Buildpacks-Powered Deployments | Draft | Standard/Interface | 2026-04-24 |  | 2027-06-30 |
 | [86](spec/aep-86) | Provider Verifications | Draft | Standard/Core | 2026-04-04 |  |  |
 | [88](spec/aep-88) | Pyth Router-Based Price Feed Contracts | Draft | Standard/Core | 2026-08-17 |  |  |
 | [89](spec/aep-89) | Unified Akash Command-Line Interface | Final (Core) | Standard/Interface | 2026-08-14 | 2026-10-08 |  |
