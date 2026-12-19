@@ -11,7 +11,7 @@ estimated-completion: 2026-12-31
 roadmap: major
 ---
 
-> **Migration documentation:** For details about the migration and the current process, see [doc/README.md](./doc/README.md) — the Akash Chain Migration Program document set, which specifies the migration to execution depth and supersedes this RFP where the two conflict.
+> **Migration documentation:** For details about the migration and the current process, see [doc/README.md](https://github.com/akash-network/AEP/blob/main/spec/aep-79/doc/README.md) — the Akash Chain Migration Program document set, which specifies the migration to execution depth and supersedes this RFP where the two conflict.
 
 ## Abstract
 
