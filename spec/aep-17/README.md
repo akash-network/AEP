@@ -110,7 +110,7 @@ Attempting to use the `same port` on `two different` services with the same endp
 
 Assigned IP Leases info can be displayed from the Akash CLI via the `lease-status` command.
 
-_**NOTE**_ _**-**_ ensure the `AKASH_DSEQ` and `AKASH_PROVIDER` environment variables are defined prior to issuing this command. Additional info on environment variables set up for the Akash CLI is available [here](/docs/deployments/akash-cli/installation/).
+_**NOTE**_ _**-**_ ensure the `AKASH_DSEQ` and `AKASH_PROVIDER` environment variables are defined prior to issuing this command. Additional info on environment variables set up for the Akash CLI is available [here](https://akash.network/docs/developers/deployment/cli/).
 
 ```
 provider-services lease-status --from $AKASH_ACCOUNT_ADDRESS
